@@ -1,0 +1,150 @@
+[
+  {
+    "id": "schedule",
+    "icon": "📅",
+    "title": "Japan's Job Hunting Schedule",
+    "summary": "Understand the timeline of shukatsu, starting from the summer of your 3rd year.",
+    "content": [
+      {
+        "heading": "3rd Year, June–September: Summer Internships",
+        "text": "Many companies hold summer internships during this period. These can sometimes lead directly to early selection, so participate actively. It's also a great opportunity to research companies."
+      },
+      {
+        "heading": "3rd Year, October–February: Winter Internships & Company Research",
+        "text": "Winter internships and company information sessions become more frequent. Deepen your self-analysis and start preparing your entry sheets (ES). This is also a good time for OB/OG visits (alumni networking)."
+      },
+      {
+        "heading": "3rd Year, March: Information Ban Lifted & Entry Period Begins",
+        "text": "On March 1st, companies officially release their recruitment information. Start making entries on job hunting sites like MyNavi and Rikunabi. Book information sessions early."
+      },
+      {
+        "heading": "4th Year, June onward: Selection & Interviews Begin",
+        "text": "Official selection (interviews) starts from June 1st. However, many companies conduct de facto selection before June, so be prepared early."
+      },
+      {
+        "heading": "4th Year, June–October: Job Offers (Naitei)",
+        "text": "Once you receive a job offer (naitei), check the acceptance deadline. If you have multiple offers, compare them carefully. If declining an offer, do so promptly and politely."
+      }
+    ]
+  },
+  {
+    "id": "entry-sheet",
+    "icon": "📝",
+    "title": "How to Write an Entry Sheet (ES)",
+    "summary": "Learn about common ES questions like 'gakuchika' and motivation, with writing tips.",
+    "content": [
+      {
+        "heading": "What is an Entry Sheet?",
+        "text": "An Entry Sheet (ES) is an application document submitted to companies during shukatsu. Unlike a resume, it requires written responses to company-specific questions. It's the first step in the screening process, making it extremely important."
+      },
+      {
+        "heading": "Common Question: Gakuchika (What you worked hard on in university)",
+        "text": "Choose specific episodes from study abroad, part-time work, club activities, or research. Use the STAR method (Situation → Task → Action → Result) for clear communication. Quantifying your achievements makes it even stronger."
+      },
+      {
+        "heading": "Common Question: Motivation for Applying",
+        "text": "Clearly address three points: 'Why this industry?', 'Why this company?', and 'What do you want to do after joining?'. Read the company's IR information and press releases to write company-specific reasons."
+      },
+      {
+        "heading": "Unique Selling Points for International Students",
+        "text": "Multilingual ability, cross-cultural understanding, and global perspectives are major strengths. Emphasize not just your Japanese skills, but your ability to bridge your home country and Japan."
+      }
+    ]
+  },
+  {
+    "id": "interview",
+    "icon": "🗣️",
+    "title": "Interview Preparation",
+    "summary": "Common questions, business etiquette, and dress code tips for interviews.",
+    "content": [
+      {
+        "heading": "Types of Interviews",
+        "text": "Japanese shukatsu interviews include group interviews, individual interviews, and group discussions (GD). The number varies by company, but 2-4 rounds of interviews are typical."
+      },
+      {
+        "heading": "Frequently Asked Questions",
+        "text": "- Please introduce yourself\n- What did you work hard on during university?\n- What is your motivation for applying?\n- What are your strengths and weaknesses?\n- Why do you want to work in Japan?\n- What do you want to do after joining?\nPrepare answers for these questions in advance."
+      },
+      {
+        "heading": "Dress Code & Etiquette",
+        "text": "A recruit suit (black or navy suit) is standard. There are unique Japanese etiquette rules like knocking 3 times before entering, bowing at 30 degrees, and proper seating posture. Practice with mock interviews."
+      },
+      {
+        "heading": "Online Interview Tips",
+        "text": "Use a white wall or virtual background. Ensure good lighting so your face is clearly visible. Check your internet connection and maintain eye contact with the camera."
+      }
+    ]
+  },
+  {
+    "id": "spi",
+    "icon": "📊",
+    "title": "SPI & Written Test Prep",
+    "summary": "Overview of aptitude tests like SPI and how to prepare for them.",
+    "content": [
+      {
+        "heading": "What is SPI?",
+        "text": "SPI (Synthetic Personality Inventory) is the most widely used aptitude test in Japanese shukatsu. It consists of three parts: verbal ability (Japanese language), non-verbal ability (math), and personality assessment."
+      },
+      {
+        "heading": "Key Points for International Students",
+        "text": "The verbal section tests Japanese reading comprehension. JLPT N1-level Japanese is generally sufficient, but idioms and proverbs may also appear. The non-verbal section tests mathematical thinking and can be improved with practice."
+      },
+      {
+        "heading": "Other Aptitude Tests",
+        "text": "Companies use various tests including Tamatebako, CAB/GAB, and TG-WEB. Research which test your target company uses in advance."
+      },
+      {
+        "heading": "Recommended Study Methods",
+        "text": "- Practice with SPI prep books (e.g., 'Kore ga Hontou no SPI3 da!')\n- Use online practice tests\n- Practice with time management in mind\n- Focus on your weak areas"
+      }
+    ]
+  },
+  {
+    "id": "visa",
+    "icon": "🛂",
+    "title": "Visa & Residence Status",
+    "summary": "How to change from 'Student' to 'Engineer/Specialist in Humanities/International Services' visa.",
+    "content": [
+      {
+        "heading": "Changing to a Work Visa",
+        "text": "After receiving a job offer, you need to change your residence status from 'Student' to a work visa such as 'Engineer/Specialist in Humanities/International Services'. Start the application 3-4 months before your start date."
+      },
+      {
+        "heading": "Required Documents",
+        "text": "- Application for Change of Status of Residence\n- Passport and Residence Card\n- Graduation certificate (or expected graduation certificate)\n- Job offer letter and employment contract\n- Company's certificate of registered matters and financial statements\nYour company's HR department will often help prepare these documents."
+      },
+      {
+        "heading": "Designated Activities Visa (Continuing Job Search)",
+        "text": "If you want to continue job hunting after graduation, you can change to a 'Designated Activities' visa, allowing up to 1 year (with renewal) of job hunting in Japan. A recommendation letter from your university is required."
+      },
+      {
+        "heading": "Important Notes",
+        "text": "The visa change review takes 1-3 months. Apply with plenty of time. Also, conditions for part-time work (permission for activities other than those permitted) change, so check the Immigration Bureau's website for the latest information."
+      }
+    ]
+  },
+  {
+    "id": "after-offer",
+    "icon": "🎉",
+    "title": "From Job Offer to Starting Work",
+    "summary": "What to do after getting naitei: acceptance, preparation, and moving.",
+    "content": [
+      {
+        "heading": "Accepting the Offer",
+        "text": "When you receive a job offer (naitei), check the acceptance deadline and respond within it. If you have multiple offers, compare them carefully. Decline other offers promptly and politely."
+      },
+      {
+        "heading": "Pre-Employment Preparation",
+        "text": "- Open a bank account (for salary deposits)\n- Arrange housing (some companies offer dormitories)\n- Get a health checkup\n- Prepare employment documents (pension handbook, My Number, etc.)\n- Attend business manner training"
+      },
+      {
+        "heading": "Pre-Employment Training & Social Events",
+        "text": "Many companies hold training sessions and social events for new hires before the official start date. Participate actively to connect with future colleagues and learn about the company culture."
+      },
+      {
+        "heading": "What to Know After Joining",
+        "text": "April is the standard start date. The first few months typically involve new employee training. Learning about Japanese workplace culture early (hourensou reporting, business card exchange, etc.) will help you adapt smoothly."
+      }
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>就活ガイド | 就活ナビ for 留学生</title>
+  <meta name="description" content="日本の就活スケジュール、ES・面接対策、SPI、ビザ情報など留学生が知るべき就活のすべて。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">🎓</span>
+        <span data-i18n="site_name">就活ナビ for 留学生</span>
+      </a>
+      <nav class="nav">
+        <button class="hamburger" aria-label="Menu" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" data-i18n="nav_home">ホーム</a></li>
+          <li><a href="guide.html" class="active" data-i18n="nav_guide">就活ガイド</a></li>
+          <li><a href="companies.html" data-i18n="nav_companies">企業を探す</a></li>
+        </ul>
+        <div class="lang-toggle">
+          <button class="lang-btn active" data-lang="ja">JA</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <h1 data-i18n="guide_page_title">就活ガイド</h1>
+    <p data-i18n="guide_page_subtitle">日本の就活を知ろう。各トピックをクリックして詳細を確認できます。</p>
+  </section>
+
+  <!-- Guide Content -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="guide-grid" id="guide-grid">
+        <!-- Cards will be rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p data-i18n="footer_text">就活ナビ for 留学生 - 外国人留学生の就職活動を応援するサイトです。</p>
+      <p class="footer-disclaimer" data-i18n="footer_disclaimer">※ 掲載情報は参考情報です。最新の情報は各企業の公式サイトをご確認ください。</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scroll-top" data-i18n-title="scroll_top" title="トップへ戻る">↑</button>
+
+  <script src="js/main.js"></script>
+  <script src="js/guide.js"></script>
+</body>
+</html>

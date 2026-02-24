@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": { "ja": "グローバルテック株式会社", "en": "Global Tech Inc." },
+    "industry": "it",
+    "japanese_level": "n2",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "グローバル展開するITソリューション企業。多国籍チームで最先端技術を開発しています。英語でのコミュニケーションも多く、留学生が活躍しやすい環境です。",
+      "en": "A globally expanding IT solutions company. Developing cutting-edge technology with multinational teams. English communication is common, creating an environment where international students thrive."
+    },
+    "url": "#"
+  },
+  {
+    "id": 2,
+    "name": { "ja": "サクラモーターズ株式会社", "en": "Sakura Motors Co., Ltd." },
+    "industry": "manufacturing",
+    "japanese_level": "n1",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "世界トップクラスの自動車メーカー。海外拠点も多く、グローバル人材を積極的に採用。技術職・営業職ともに留学生の採用実績あり。",
+      "en": "A world-class automobile manufacturer with numerous overseas offices. Actively recruiting global talent. Has track record of hiring international students for both engineering and sales positions."
+    },
+    "url": "#"
+  },
+  {
+    "id": 3,
+    "name": { "ja": "ブリッジコンサルティング", "en": "Bridge Consulting" },
+    "industry": "consulting",
+    "japanese_level": "n1",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "日系企業の海外進出をサポートする経営コンサルティングファーム。多言語対応力と異文化理解を持つ留学生を歓迎します。",
+      "en": "A management consulting firm supporting Japanese companies' overseas expansion. Welcomes international students with multilingual abilities and cross-cultural understanding."
+    },
+    "url": "#"
+  },
+  {
+    "id": 4,
+    "name": { "ja": "アジアトレーディング株式会社", "en": "Asia Trading Corp." },
+    "industry": "trading",
+    "japanese_level": "n2",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "アジア各国との貿易を行う総合商社。海外とのビジネス経験が豊富で、多様なバックグラウンドを持つ人材が活躍中。",
+      "en": "A general trading company dealing across Asia. Rich in overseas business experience with diverse talent thriving across the organization."
+    },
+    "url": "#"
+  },
+  {
+    "id": 5,
+    "name": { "ja": "ネクストフィナンシャルグループ", "en": "Next Financial Group" },
+    "industry": "finance",
+    "japanese_level": "n1",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "革新的な金融サービスを提供するフィンテック企業。データサイエンスやAI分野の人材を求めており、理系留学生に特におすすめ。",
+      "en": "A fintech company offering innovative financial services. Seeking talent in data science and AI, making it especially recommended for STEM international students."
+    },
+    "url": "#"
+  },
+  {
+    "id": 6,
+    "name": { "ja": "クロスカルチャー株式会社", "en": "Cross Culture Inc." },
+    "industry": "service",
+    "japanese_level": "n3",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "多言語対応のカスタマーサポートやローカライゼーションサービスを提供。日本語レベルN3から応募可能で、多くの留学生が活躍しています。",
+      "en": "Providing multilingual customer support and localization services. Applications welcome from N3 level, with many international students actively working here."
+    },
+    "url": "#"
+  },
+  {
+    "id": 7,
+    "name": { "ja": "フューチャーロボティクス", "en": "Future Robotics" },
+    "industry": "it",
+    "japanese_level": "english",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "ロボティクスとAIの研究開発を行うスタートアップ。社内公用語は英語。高い技術力を持つエンジニアを世界中から募集しています。",
+      "en": "A startup specializing in robotics and AI R&D. English is the official company language. Recruiting talented engineers from around the world."
+    },
+    "url": "#"
+  },
+  {
+    "id": 8,
+    "name": { "ja": "ジャパンプレシジョン工業", "en": "Japan Precision Industries" },
+    "industry": "manufacturing",
+    "japanese_level": "n2",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "精密機器メーカー。海外工場の管理職候補として留学生を積極採用。入社後の日本語研修制度も充実しています。",
+      "en": "A precision equipment manufacturer. Actively hiring international students as future managers for overseas factories. Comprehensive Japanese language training program available after joining."
+    },
+    "url": "#"
+  },
+  {
+    "id": 9,
+    "name": { "ja": "デジタルクリエイト", "en": "Digital Create" },
+    "industry": "it",
+    "japanese_level": "n3",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "Webアプリケーション開発を行うIT企業。リモートワーク中心で柔軟な働き方が可能。プログラミングスキルがあればN3レベルから応募可能。",
+      "en": "An IT company specializing in web application development. Primarily remote work with flexible working styles. Applications welcome from N3 level if you have programming skills."
+    },
+    "url": "#"
+  },
+  {
+    "id": 10,
+    "name": { "ja": "ワールドコネクト商事", "en": "World Connect Trading" },
+    "industry": "trading",
+    "japanese_level": "n1",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "食品・日用品の輸出入を手がける専門商社。世界各国にネットワークを持ち、語学力を活かせるポジションが豊富です。",
+      "en": "A specialized trading company dealing in food and consumer goods import/export. With a global network, there are many positions where language skills are highly valued."
+    },
+    "url": "#"
+  },
+  {
+    "id": 11,
+    "name": { "ja": "イノベーションパートナーズ", "en": "Innovation Partners" },
+    "industry": "consulting",
+    "japanese_level": "n2",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "DX推進を支援するITコンサルティングファーム。外国人コンサルタントも多数在籍し、ダイバーシティを重視した職場環境です。",
+      "en": "An IT consulting firm supporting digital transformation. Many international consultants on staff with a workplace culture that values diversity."
+    },
+    "url": "#"
+  },
+  {
+    "id": 12,
+    "name": { "ja": "サンライズホスピタリティ", "en": "Sunrise Hospitality" },
+    "industry": "service",
+    "japanese_level": "english",
+    "has_international_hiring": true,
+    "description": {
+      "ja": "インバウンド観光に特化したホテルチェーン。英語力を活かしたフロントスタッフ、マーケティング職を募集中。ビザサポートあり。",
+      "en": "A hotel chain specializing in inbound tourism. Recruiting front desk staff and marketing positions where English skills are valued. Visa sponsorship available."
+    },
+    "url": "#"
+  }
+]
